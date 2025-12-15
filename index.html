@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INKED</title>
+    <link rel="shortcut icon" href="./img/logo-azul.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://use.typekit.net/jsg3kzl.css">
+
+</head>
+
+<body>
+
+    <!-- ----NAVBAR---- -->
+
+    <header class="header">
+        <nav class="nav-bar">
+            <a href="index.html" class="logo"> <img src="./img/logo.png" alt="" alt="" width="50"> </a>
+
+            <input type="checkbox" id="checkbox" class="checkbox">
+            <label for="checkbox" class="label-menu"><span class="hamburger"></span></label>
+
+            <ul class="nav-links">
+                <li><a href="#about"> Sobre Nós</a></li>
+                <li><a href="#gallery"> Artistas </a></li>
+                <li><a href="#contact"> Contato </a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- ----SOBRE NÓS---- -->
+
+    <section id="about" class="about">
+
+        <div class="about-content">
+
+            <div class="texto">
+                <h1>SOBRE NÓS</h1>
+                <p>A Inked se apresenta como uma plataforma de portfólio para tatuadores, criada para conectar
+                    artistas e clientes de forma simples e direta. Nosso propósito é valorizar o trabalho de quem tatua
+                    — oferecendo um espaço organizado, profissional e visualmente atrativo para expor seus estilos,
+                    técnicas e trajetórias. </p>
+
+                <p>Ao mesmo tempo, queremos facilitar a vida de quem busca a tatuagem perfeita. Na Inked, o cliente pode
+                    encontrar tatuadores de acordo com estilo artístico, faixa de preço, localização e experiência,
+                    tornando a escolha mais segura, mais consciente e mais alinhada com aquilo que deseja expressar.</p>
+            </div>
+            <img src="./img/sobre-nós.png" alt="">
+        </div>
+
+    </section>
+
+    <!-- ----GALERIA---- -->
+
+    <section id="gallery" class="gallery">
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="./img/ryuji-karai.jpg" alt="">
+                <div class="gallery-overlay">
+                    <a href="artista-ryuji.html">
+                        <h3>Ryuji Karai</h3>
+                    </a>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="./img/cinzas-de-guerra.jpg" alt="">
+                <div class="gallery-overlay">
+                    <a href="artista-cinzas.html">
+                        <h3>Cinzas de Guerra</h3>
+                    </a>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="./img/mafratatu.jpg" alt="">
+                <div class="gallery-overlay">
+                    <a href="artista-mafratatu.html">
+                        <h3>Mafratatu</h3>
+                    </a>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="./img/lordarth.jpg" alt="">
+                <div class="gallery-overlay">
+                    <a href="artista-lordarth.html">
+                        <h3>Lordarth</h3>
+                    </a>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="./img/fragmentado.jpg" alt="">
+                <div class="gallery-overlay">
+                    <a href="artista-fragmentado.html">
+                        <h3>Fragmentado</h3>
+                    </a>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="./img/kmistattoo.jpg" alt="">
+                <div class="gallery-overlay">
+                    <a href="artista-kmistattoo.html">
+                        <h3>Kmistattoo</h3>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ---CONTATO--- -->
+
+    <section id="contact" class="contact">
+
+
+        <div class="contact-border">
+            <h2>FALE CONOSCO</h2>
+            <form action="https://formspree.io/f/xkgdvblz" method="POST" class="contact-form">
+                <h4>Nome</h4>
+                <input type="text" name="nome" id="" placeholder="Seu nome" required>
+                <h4>E-mail</h4>
+                <input type="email" name="email" id="" placeholder="Seu e-mail" required>
+                <h4>Telefone</h4>
+                <input type="tel" name="telefone" id="" placeholder="Seu telefone">
+                <h4>Mensagem</h4>
+                <textarea name="mensagem" id="" placeholder="Sua mensagem" rows="5" required></textarea>
+                <button type="submit" class="submit-button">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ----RODAPÉ---- -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <p>&copy; 2025 <img src="./img/inked-bege.png" alt="">. Todos os direitos reservados. Desenvolvido por Brenda Guerreiro, David Sanches, Hel Lins e Sophia Tozelli.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

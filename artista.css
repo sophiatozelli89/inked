@@ -1,0 +1,356 @@
+:root {
+    --bege: #f2e8d5;
+    --laranja: #cf4e02;
+    --azul: #021c37;
+    --vermelho: #730202;
+    --preto: #010203;
+    --transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* font-family: "mazurquica-vf", sans-serif;
+font-variation-settings: "wght" 100; */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "nunito-sans", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: var(--preto);
+    background-color: var(--bege);
+    line-height: 1.6;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    background-color: var(--azul);
+    z-index: 100;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 40px;
+    padding-top: 0.8rem;
+    padding-bottom: 0.5rem;
+}
+
+.logo {
+    text-decoration: none;
+    max-width: 5px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--bege);
+    font-weight: 400;
+    position: relative;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    width: 100%;
+    color: var(--laranja);
+}
+
+.label-menu,
+.checkbox {
+    display: none;
+}
+
+.about-artist {
+    padding-top: 5rem;
+    padding-bottom: 8rem;
+    margin: 0 auto;
+    background-color: var(--azul);
+    overflow: auto;
+}
+
+.about-content img {
+    object-fit: cover;
+    width: 560px;
+    height: 465px;
+    border-bottom-right-radius: 15px;
+    border-top-right-radius: 15px;
+    float: left;
+    margin-right: 50px;
+}
+
+.texto {
+    padding-right: 5rem;
+    overflow: hidden;
+}
+
+.about-artist h2 {
+    font-family: "mazurquica-vf", sans-serif;
+    font-variation-settings: "wght" 900;
+    font-size: 4rem;
+    color: var(--laranja);
+    margin-bottom: -20px;
+}
+
+.about-artist h4 {
+    font-size: 2rem;
+    color: var(--bege);
+    padding-bottom: 2.5rem;
+}
+
+.about-artist p {
+    color: var(--bege);
+    font-size: 1.3rem;
+    padding-bottom: 0.8rem;
+}
+
+.about-artist p a {
+    text-decoration: none;
+    color: var(--bege);
+    font-size: 1.6rem;
+    transition: var(--transition);
+}
+
+.about-artist p a:hover {
+    color: var(--laranja);
+}
+
+.about-artist p i {
+    font-size: 1.6rem;
+}
+
+.principal {
+    width: 60%;
+    margin: 5rem auto;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(18, 5VW);
+    gap: 1rem;
+}
+
+.img-galeria {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.item-galeria {
+    overflow: hidden;
+}
+
+.item1 {
+    grid-column: 1 / span 5;
+    grid-row: 1 / span 5;
+    border-radius: 10px;
+}
+
+.item2 {
+    grid-column: 6 / span 3;
+    grid-row: 1 / span 5;
+    border-radius: 10px;
+}
+
+.item3 {
+    grid-column: 1 / span 4;
+    grid-row: 6 / span 5;
+    border-radius: 10px;
+}
+
+.item4 {
+    grid-column: 5 / span 4;
+    grid-row: 6 / span 7;
+    border-radius: 10px;
+}
+
+.item5 {
+    grid-column: 1 / span 4;
+    grid-row: 11 / span 8;
+    border-radius: 10px;
+}
+
+.item6 {
+    grid-column: 5 / span 4;
+    grid-row: 13 / span 6;
+    border-radius: 10px;
+}
+
+.footer {
+    background-color: var(--azul);
+    color: var(--bege);
+    padding: 1rem 5%;
+    text-align: center;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+}
+
+.footer-content img {
+    max-width: 2.2rem;
+}
+
+@media (max-width: 1280px) {
+
+    .about-content img {
+        object-fit: cover;
+        max-width: 370px;
+        height: 480px;
+    }
+
+    .texto {
+        padding-right: 2rem;
+    }
+
+    .about-artist p {
+        font-size: 1.1rem;
+    }
+
+    .about-artist p a,
+    .about-artist p i {
+        font-size: 1.3rem;
+    }
+
+    .about-artist {
+    padding-top: 3rem;
+    padding-bottom: 5rem;
+    }
+
+    .about-artist h2 {
+        font-size: 3rem;
+    }
+
+    .about-artist h4 {
+        font-size: 1.8rem;
+        padding-bottom: 1.5rem;
+    }
+
+    .principal {
+        width: 80%;
+        margin: 3rem auto;
+    }
+
+    .galeria {
+        gap: 0.7rem;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .nav-links {
+        display: block;
+        position: absolute;
+        top: 4.6rem;
+        left: 0;
+        background: var(--azul);
+        text-align: center;
+        width: 100%;
+        height: 0;
+        z-index: 100;
+        visibility: hidden;
+        overflow-y: hidden;
+        transition: 0.5s;
+    }
+
+    .nav-links a {
+        padding: 1 rem 0;
+        margin-inline: 1rem;
+        border-bottom: 0.0625rem;
+        border-radius: 0;
+    }
+
+    .label-menu {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        color: var(--bege);
+        padding-block: 1rem;
+        cursor: pointer;
+    }
+
+    .hamburger {
+        border-top: 0.125rem solid;
+        width: 1.25rem;
+    }
+
+    .hamburger::before,
+    .hamburger::after {
+        content: " ";
+        display: block;
+        width: 1.25rem;
+        height: 0.125rem;
+        background: currentColor;
+        margin-top: 0.3125rem;
+    }
+
+    .checkbox:checked~.nav-links {
+        height: 100px;
+        visibility: visible;
+        overflow-y: auto;
+    }
+
+    .about-artist {
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+    }
+
+    .about-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .about-content img {
+        width: 300px;
+        height: 350px;
+        margin: 0;
+        float: none;
+        border-radius: 15px;
+    }
+
+    .texto {
+        padding: 2rem;
+    }
+
+    .about-artist p {
+        font-size: 1rem;
+    }
+
+    .about-artist p a,
+    .about-artist p i {
+        font-size: 1.2rem;
+    }
+
+    .principal {
+        width: 80%;
+        margin: 3rem auto;
+    }
+
+    .galeria {
+        gap: 0.7rem;
+        padding-bottom: 5.7rem;
+    }
+
+}
